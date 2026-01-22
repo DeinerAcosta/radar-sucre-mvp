@@ -1,0 +1,9 @@
+{
+  "name": "Radar Proyectos Sucre",
+  "short_name": "RadarSucre",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#004aad",
+  "icons": []
+}
